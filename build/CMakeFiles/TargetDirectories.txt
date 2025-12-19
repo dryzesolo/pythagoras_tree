@@ -1,0 +1,3 @@
+/home/dryze/projects/pythagoras_tree/build/CMakeFiles/pythagoras_tree.dir
+/home/dryze/projects/pythagoras_tree/build/CMakeFiles/edit_cache.dir
+/home/dryze/projects/pythagoras_tree/build/CMakeFiles/rebuild_cache.dir
