@@ -15,3 +15,5 @@ add_executable(pythagoras_tree
 
 find_package(FLTK REQUIRED)
 target_link_libraries(pythagoras_tree ${FLTK_LIBRARIES})
+
+
